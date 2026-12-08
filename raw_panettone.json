@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "PPP"
+  ],
+  "key": {
+    "D": { "item": "panetonedelight:panettone_dough_bowl" },
+    "P": { "item": "minecraft:paper" }
+  },
+  "result": { "id": "panetonedelight:raw_panettone", "count": 1 }
+}

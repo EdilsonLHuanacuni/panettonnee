@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "bites=0": { "model": "panetonedelight:block/glazed_panettone_block" },
+    "bites=1": { "model": "panetonedelight:block/glazed_panettone_block_slice1" },
+    "bites=2": { "model": "panetonedelight:block/glazed_panettone_block_slice2" },
+    "bites=3": { "model": "panetonedelight:block/glazed_panettone_block_slice3" }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "panetonedelight:panettone" },
+    { "item": "panetonedelight:sweet_glaze" },
+    { "item": "panetonedelight:candied_fruit" }
+  ],
+  "result": { "id": "panetonedelight:glazed_panettone", "count": 1 }
+}

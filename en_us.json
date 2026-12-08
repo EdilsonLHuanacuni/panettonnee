@@ -1,0 +1,21 @@
+{
+  "itemGroup.panetonedelight": "Panettone Delight",
+  "item.panetonedelight.candied_fruit": "Candied Fruit",
+  "item.panetonedelight.chocolate_chips": "Chocolate Chips",
+  "item.panetonedelight.sweet_glaze": "Sweet Glaze",
+  "item.panetonedelight.base_dough_bowl": "Base Dough Bowl",
+  "item.panetonedelight.panettone_dough_bowl": "Classic Panettone Dough",
+  "item.panetonedelight.chocotone_dough_bowl": "Chocotone Dough",
+  "item.panetonedelight.raw_panettone": "Raw Panettone in Mold",
+  "item.panetonedelight.raw_chocotone": "Raw Chocotone in Mold",
+  "item.panetonedelight.panettone": "Classic Panettone",
+  "item.panetonedelight.chocotone": "Chocotone",
+  "item.panetonedelight.glazed_panettone": "Festive Glazed Panettone",
+  "item.panetonedelight.panettone_slice": "Classic Panettone Slice",
+  "item.panetonedelight.chocotone_slice": "Chocotone Slice",
+  "item.panetonedelight.glazed_panettone_slice": "Glazed Panettone Slice",
+  "item.panetonedelight.hot_chocolate_mug": "Cozy Hot Chocolate Mug",
+  "block.panetonedelight.panettone_block": "Classic Panettone",
+  "block.panetonedelight.chocotone_block": "Chocotone",
+  "block.panetonedelight.glazed_panettone_block": "Festive Glazed Panettone"
+}

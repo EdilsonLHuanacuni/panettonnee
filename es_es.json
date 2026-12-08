@@ -1,0 +1,21 @@
+{
+  "itemGroup.panetonedelight": "Panettone Delight",
+  "item.panetonedelight.candied_fruit": "Fruta Confitada",
+  "item.panetonedelight.chocolate_chips": "Chispas de Chocolate",
+  "item.panetonedelight.sweet_glaze": "Glaseado Dulce",
+  "item.panetonedelight.base_dough_bowl": "Base de Masa en Bowl",
+  "item.panetonedelight.panettone_dough_bowl": "Masa de Panetón Clásico",
+  "item.panetonedelight.chocotone_dough_bowl": "Masa de Chocotón",
+  "item.panetonedelight.raw_panettone": "Panetón Crudo en Molde",
+  "item.panetonedelight.raw_chocotone": "Chocotón Crudo en Molde",
+  "item.panetonedelight.panettone": "Panetón Clásico",
+  "item.panetonedelight.chocotone": "Chocotón",
+  "item.panetonedelight.glazed_panettone": "Panetón Glaseado Navideño",
+  "item.panetonedelight.panettone_slice": "Rebanada de Panetón Clásico",
+  "item.panetonedelight.chocotone_slice": "Rebanada de Chocotón",
+  "item.panetonedelight.glazed_panettone_slice": "Rebanada de Panetón Glaseado",
+  "item.panetonedelight.hot_chocolate_mug": "Taza de Chocolate Caliente Cozy",
+  "block.panetonedelight.panettone_block": "Panetón Clásico",
+  "block.panetonedelight.chocotone_block": "Chocotón",
+  "block.panetonedelight.glazed_panettone_block": "Panetón Glaseado Navideño"
+}

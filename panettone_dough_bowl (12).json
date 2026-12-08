@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "panetonedelight:item/panettone_dough_bowl"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "textures": {
+    "particle": "panetonedelight:block/chocotone_side",
+    "bottom": "panetonedelight:block/chocotone_side",
+    "top": "panetonedelight:block/chocotone_top",
+    "side": "panetonedelight:block/chocotone_side",
+    "inside": "panetonedelight:block/chocotone_inside"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 3],
+      "to": [8, 11, 13],
+      "faces": {
+        "down": { "texture": "#bottom", "cullface": "down" },
+        "up": { "texture": "#top" },
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "east": { "texture": "#inside" }
+      }
+    }
+  ]
+}

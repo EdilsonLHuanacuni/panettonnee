@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "panetonedelight:base_dough_bowl" },
+    { "item": "panetonedelight:candied_fruit" }
+  ],
+  "result": { "id": "panetonedelight:panettone_dough_bowl", "count": 1 }
+}

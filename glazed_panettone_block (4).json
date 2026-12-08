@@ -1,0 +1,23 @@
+{
+  "textures": {
+    "particle": "panetonedelight:block/glazed_panettone_side",
+    "bottom": "panetonedelight:block/glazed_panettone_side",
+    "top": "panetonedelight:block/glazed_panettone_top",
+    "side": "panetonedelight:block/glazed_panettone_side",
+    "inside": "panetonedelight:block/glazed_panettone_side"
+  },
+  "elements": [
+    {
+      "from": [3, 0, 3],
+      "to": [13, 11, 13],
+      "faces": {
+        "down": { "texture": "#bottom", "cullface": "down" },
+        "up": { "texture": "#top" },
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "east": { "texture": "#inside" }
+      }
+    }
+  ]
+}
