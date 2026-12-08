@@ -1,0 +1,77 @@
+name: Compilar Mod NeoForge 1.21.1
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Organizar carpetas automáticamente para NeoForge
+        run: |
+          mkdir -p src/main/java/com/panetonedelight/block
+          mkdir -p src/main/java/com/panetonedelight/item
+          mkdir -p src/main/java/com/panetonedelight/registry
+          mkdir -p src/main/resources/META-INF
+          mkdir -p src/main/resources/assets/panetonedelight/blockstates
+          mkdir -p src/main/resources/assets/panetonedelight/lang
+          mkdir -p src/main/resources/assets/panetonedelight/models/block
+          mkdir -p src/main/resources/assets/panetonedelight/models/item
+          mkdir -p src/main/resources/assets/panetonedelight/textures/block
+          mkdir -p src/main/resources/assets/panetonedelight/textures/item
+          mkdir -p src/main/resources/data/panetonedelight/recipe
+          mkdir -p src/main/resources/data/minecraft/tags/block
+
+          # Borrar duplicados con paréntesis ej: archivo (2).json
+          find . -maxdepth 1 -name "* (*)*" -delete
+
+          # Mover archivos Java
+          [ -f PanettoneDelight.java ] && mv PanettoneDelight.java src/main/java/com/panetonedelight/
+          [ -f PanettoneBlock.java ] && mv PanettoneBlock.java src/main/java/com/panetonedelight/block/
+          mv *.java src/main/java/com/panetonedelight/registry/ 2>/dev/null || true
+
+          # Mover neoforge.mods.toml
+          [ -f neoforge.mods.toml ] && mv neoforge.mods.toml src/main/resources/META-INF/
+
+          # Mover idioma
+          [ -f en_us.json ] && mv en_us.json src/main/resources/assets/panetonedelight/lang/
+          [ -f es_es.json ] && mv es_es.json src/main/resources/assets/panetonedelight/lang/
+
+          # Mover texturas (.png)
+          mv *_top*.png *_side*.png *_bottom*.png *_inner*.png src/main/resources/assets/panetonedelight/textures/block/ 2>/dev/null || true
+          mv *.png src/main/resources/assets/panetonedelight/textures/item/ 2>/dev/null || true
+
+          # Mover JSONs (blockstates, modelos y recetas)
+          [ -f mineable_axe.json ] && mv mineable_axe.json src/main/resources/data/minecraft/tags/block/axe.json
+          mv *_block.json src/main/resources/assets/panetonedelight/blockstates/ 2>/dev/null || true
+          mv *_stage*.json src/main/resources/assets/panetonedelight/models/block/ 2>/dev/null || true
+          mv *.json src/main/resources/data/panetonedelight/recipe/ 2>/dev/null || true
+
+      - name: Configurar Java 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Instalar Gradle 8.8
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.8'
+
+      - name: Compilar el mod (.jar)
+        run: gradle build --stacktrace
+
+      - name: Subir el archivo .jar compilado
+        uses: actions/upload-artifact@v4
+        with:
+          name: PanettoneDelight-1.21.1-NeoForge
+          path: |
+            build/libs/*.jar
+            !build/libs/*-sources.jar
+            !build/libs/*-slim.jar
